@@ -1,1 +1,2 @@
 In this phase I learnt all the git commands (both local and remote) from basics to advanced and now playing with branches and PR's and now i closed a branch named test1 by creating a PR and merging it
+Now i'm issuing a PR to an Issue manually
